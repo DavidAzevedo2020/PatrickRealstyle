@@ -395,30 +395,6 @@ ul {
     padding: 40px 20px;
 }
 
-.hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 24px;
-    background: rgba(200,169,110,0.1);
-    border: 1px solid rgba(200,169,110,0.3);
-    border-radius: 50px;
-    margin-bottom: 32px;
-}
-
-.hero-badge i {
-    color: var(--primary);
-    font-size: 0.9rem;
-}
-
-.hero-badge span {
-    color: var(--primary);
-    font-size: 0.85rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
-
 .hero h1 {
     font-family: var(--font-heading);
     font-size: clamp(3rem, 8vw, 6rem);
@@ -588,11 +564,24 @@ ul {
     width: 100%;
     height: 500px;
     object-fit: cover;
+    object-position: center top;
     transition: transform 0.6s ease;
 }
 
 .image-frame:hover img {
     transform: scale(1.03);
+}
+
+.image-blur-overlay {
+    position: absolute;
+    bottom: 35%;
+    left: 2%;
+    width: 5%;
+    height: 10%;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 4px;
+    pointer-events: none;
 }
 
 .image-decoration {
@@ -1599,6 +1588,11 @@ ul {
     .payment-methods {
         gap: 24px;
     }
+
+    /* CTA */
+    .cta-section {
+        padding: 70px 0;
+    }
 }
 
 @media (max-width: 480px) {
@@ -1631,6 +1625,16 @@ ul {
 
     .whatsapp-tooltip {
         display: none;
+    }
+
+    /* CTA */
+    .cta-section {
+        padding: 60px 0;
+    }
+
+    /* Payment */
+    .payment-section {
+        padding: 28px 16px;
     }
 
     .back-to-top {
