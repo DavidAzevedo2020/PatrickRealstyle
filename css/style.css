@@ -1553,6 +1553,10 @@ ul {
     }
 
     /* Hero */
+    .hero-content {
+        padding-top: 100px;
+    }
+
     .hero-actions {
         flex-direction: column;
     }
